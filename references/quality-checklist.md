@@ -8,6 +8,7 @@
 - [ ] Each substantive statement has relevant citations, not merely syntactically valid IDs.
 - [ ] Quotations, times, speakers and visual observations were not invented.
 - [ ] Inference/reconstruction is visibly distinguished from source claims.
+- [ ] The summary states what the recording says, not facts about the recording or the report; caveats do not repeat the scope-and-limits text (transcription, sampling, coverage).
 - [ ] Every figure shows content the text relies on; no figure of people merely talking. Points in a conversation are given to a speaker only where the turn is certain.
 - [ ] The text is written for the reader in the report language: terms of art explained once with the original term beside a translation, no tool vocabulary (chunk, contact sheet, verbatim, frame or segment IDs), no “(translation)” prefix on quotes (the renderer labels them).
 - [ ] Partial evidence/analysis was disclosed and approved for the exact current scope.
